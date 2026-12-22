@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Node.js
+node_modules/
+dashboard/dist/
+
+# Scala / SBT
+target/
+project/target/
+.bsp/
+
+# Operating system
+.DS_Store
+
+# Large datasets and generated outputs
+data/raw/
+data/processed/
+reports/
+
+# Spark checksum files
+*.crc
